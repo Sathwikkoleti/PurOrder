@@ -1,0 +1,33 @@
+<mvc:View controllerName="purchaseorder.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:smartFilterBar="sap.ui.comp.smartfilterbar"
+    xmlns:smartTable="sap.ui.comp.smarttable"
+    xmlns:form="sap.ui.layout.form">
+    <Page id="page" title="{i18n>title}">
+    <IconTabBar id="IconTabBar">
+    <items>
+    <IconTabFilter
+                id = "IconTabFilter"
+				icon="sap-icon://notes"
+				key="notes"
+				count="12">
+                <content>
+                    <smartTable:SmartTable id="LineItemsSmartTable" entitySet="PoHeader" smartFilterId="smartFilterBar" tableType="Table" enableExport="true" beforeExport="onBeforeExport" useVariantManagement="true" useTablePersonalisation="true" header="Line Items" showRowCount="true" persistencyKey="SmartTableAnalytical_Explored" enableAutoBinding="true" class="sapUiResponsiveContentPadding" enableAutoColumnWidth="true" editTogglable="true" 
+                    initiallyVisibleFields="po_id,supplierId,supplierName">
+				<!-- layout data used to make the table growing but the filter bar fixed -->
+				<smartTable:layoutData>
+					<FlexItemData id="FlexItemData" growFactor="1" baseSize="0%"/>
+				</smartTable:layoutData>
+			</smartTable:SmartTable>
+                </content>
+				
+			</IconTabFilter>
+    </items>
+    
+    </IconTabBar>
+    
+            
+    </Page>
+    
+</mvc:View>

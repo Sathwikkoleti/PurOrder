@@ -1,0 +1,1 @@
+poi_id,parent_po_id,materialId,materialCode,materialDesc,quantity,uom,unitPrice,amount,taxRate,discount,deliveryDate,storageLocation,batchNumber,manufacturer,category,hsCode,countryOfOrigin,remarks

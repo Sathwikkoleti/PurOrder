@@ -1,0 +1,23 @@
+<mvc:View
+    controllerName="purchaseorder.controller.second"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+>
+    <Page id="page1">
+        <GenericTile
+            id="GenericTile"
+            class="sapUiTinyMarginBegin sapUiTinyMarginTop tileLayout"
+            header="Country-Specific Profit Margin"
+            press="press"
+            frameType="OneByHalf"
+            subheader="Subtitle"
+        >
+            <TileContent id="TileContent">
+                <ImageContent
+                    id="ImageContent"
+                    src="test-resources/sap/m/demokit/sample/GenericTileAsLaunchTile/images/SAPLogoLargeTile_28px_height.png"
+                />
+            </TileContent>
+        </GenericTile>
+    </Page>
+</mvc:View>

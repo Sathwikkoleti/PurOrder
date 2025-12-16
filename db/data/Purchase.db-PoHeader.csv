@@ -1,0 +1,1 @@
+po_id,supplierId,supplierName,poNumber,poDate,currency,paymentTerms,deliveryDate,totalAmount,status,incoterms,shippingAddress,billingAddress,contactPerson,contactEmail,contactPhone,priority,approvalStatus,remarks,discount,taxAmount,createdAt,createdBy,modifiedAt,modifiedBy
